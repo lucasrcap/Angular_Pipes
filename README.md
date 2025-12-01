@@ -1,0 +1,1 @@
+Projeto em Angular que mostra um site com uma tabela de temperaturas, criado apenas para mostrar o funcionamente de alguns tipos de Pipes. Projeto criado como base a partir do curso de Angular da [Udemy](https://www.udemy.com/course/the-complete-guide-to-angular-2/)
